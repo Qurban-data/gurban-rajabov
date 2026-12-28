@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qurban-data.github.io/portfolio/sitemap.xml
